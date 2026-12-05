@@ -1,3 +1,10 @@
+/**
+ * DESIGN PATTERN: Singleton Pattern
+ * Instantiates and exports a single shared Sequelize connection pool instance
+ * across the entire backend lifecycle. This prevents connection exhaustion
+ * in PostgreSQL and ensures consistent database configuration.
+ */
+
 const { Sequelize } = require('sequelize');
 require('dotenv').config();
 
